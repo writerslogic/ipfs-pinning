@@ -97,3 +97,11 @@ References: [4EVERLAND API](https://docs.4everland.org/storage/4ever-pin/pinning
 [4EVERLAND registration](https://docs.4everland.org/get-started/quick-start-guide/registration),
 [Pinata plans](https://pinata.cloud/pricing),
 [IPFS Cluster API](https://ipfscluster.io/documentation/reference/pinsvc_api/).
+
+## Contributing
+
+[See the contribution guidelines.](CONTRIBUTING.md)
+
+## Security
+
+[Report vulnerabilities through the security policy.](SECURITY.md)
